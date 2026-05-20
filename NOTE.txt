@@ -1,0 +1,6 @@
+https://jwt-auth.readthedocs.io/en/develop/laravel-installation/
+
+#laravel new restapis_jwt
+#composer require tymon/jwt-auth  
+#php artisan vendor:publish  << Here publish this ~  --provider="Tymon\JWTAuth\Providers\LaravelServiceProvider"
+#php artisan jwt:secret
